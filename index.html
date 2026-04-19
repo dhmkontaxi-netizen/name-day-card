@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Name Day My Beautiful Boy ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            padding: 20px;
+        }
+
+        /* Side pictures style - NOW EVEN BIGGER! */
+        .side-pic {
+            position: fixed;
+            width: 180px;  /* Changed from 150px to 180px - BIGGER! */
+            height: auto;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            z-index: 10;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+            border-radius: 20px;
+            object-fit: cover;
+        }
+
+        .side-pic:hover {
+            transform: scale(1.1);
+        }
+
+        /* Left side */
+        .left-1 { left: 20px; top: 3%; }
+        .left-2 { left: 20px; top: 30%; }
+        .left-3 { left: 20px; bottom: 3%; }
+
+        /* Right side - middle picture moved DOWN */
+        .right-1 { right: 20px; top: 3%; }
+        .right-2 { right: 20px; top: 45%; }  /* MOVED DOWN from 38% to 45% */
+        .right-3 { right: 20px; bottom: 3%; }
+
+        /* Main card */
+        .card {
+            background: linear-gradient(135deg, #ffffff 0%, #f0f4f8 100%);
+            max-width: 600px;
+            width: 100%;
+            padding: 45px 35px;
+            border-radius: 65px;
+            text-align: center;
+            box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(2px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            z-index: 2;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.01);
+        }
+
+        h1 {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .star-decoration {
+            font-size: 1.8rem;
+            margin: 15px 0;
+            letter-spacing: 8px;
+            color: #ffd700;
+            text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+        }
+
+        .message {
+            font-size: 1.25rem;
+            line-height: 1.7;
+            color: #1a2a3a;
+            margin: 25px 0;
+            background: linear-gradient(135deg, #e8f0f8 0%, #dce6f0 100%);
+            padding: 25px;
+            border-radius: 35px;
+            box-shadow: inset 0 1px 3px rgba(0,0,0,0.05), 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .signature {
+            font-size: 1rem;
+            color: #2c5282;
+            margin-top: 20px;
+            font-style: italic;
+            border-top: 2px dotted #90cdf4;
+            display: inline-block;
+            padding-top: 15px;
+        }
+
+        button {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            border: none;
+            padding: 12px 28px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 50px;
+            color: white;
+            cursor: pointer;
+            margin-top: 25px;
+            transition: all 0.2s;
+            font-family: inherit;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .secret-box {
+            display: none;
+            background: linear-gradient(135deg, #e6f2ff 0%, #d4e4f5 100%);
+            padding: 18px;
+            border-radius: 30px;
+            margin-top: 20px;
+            color: #1e3c72;
+            font-weight: 500;
+            border-left: 4px solid #ffd700;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* For mobile phones */
+        @media (max-width: 700px) {
+            .side-pic {
+                width: 120px;  /* Bigger on phones too */
+            }
+            .card {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 1.7rem;
+            }
+            .message {
+                font-size: 1rem;
+                padding: 18px;
+            }
+            .left-1, .right-1 { top: 2%; }
+            .left-2 { top: 32%; }
+            .right-2 { top: 48%; }
+            .left-3, .right-3 { bottom: 2%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- LEFT SIDE PICTURES (YOUR PERSONAL PHOTOS - NOW BIGGER!) -->
+    <img class="side-pic left-1" src="https://i.imgur.com/Wm4za6b.jpeg" alt="personal photo 1">
+    <img class="side-pic left-2" src="https://i.imgur.com/M6oOZ6b.jpeg" alt="personal photo 2">
+    <img class="side-pic left-3" src="https://i.imgur.com/OBfDewG.jpeg" alt="personal photo 3">
+
+    <!-- RIGHT SIDE PICTURES (YOUR PERSONAL PHOTOS - NOW BIGGER!) -->
+    <img class="side-pic right-1" src="https://i.imgur.com/P14O54u.jpeg" alt="personal photo 4">
+    <img class="side-pic right-2" src="https://i.imgur.com/72YmLOt.jpeg" alt="personal photo 5">
+    <img class="side-pic right-3" src="https://i.imgur.com/9s1p1s8.jpeg" alt="personal photo 6">
+
+    <!-- MAIN CARD -->
+    <div class="card">
+        <h1>✨ Happy Name Day Agapi mou!!! ✨</h1>
+        <div class="star-decoration">
+            ❤️🧸❤️
+        </div>
+
+        <div class="message">
+            My baby <strong>Xronia sou Pollaaa Thoma mou</strong>,<br>
+            I want you to know baby how much you always mean to me on your special name day hehe<br>
+            Your existence lights up my whole world because God blessed me with you my beautiful boy and 
+            I am the happiest woman because of you baby<br>
+            I really pray baby you had a wonderful time with your family and friends 
+            and I really can't wait for when I will always be by your side to celebrate together baby and I am excited for every single thing God has prepared for us in our beautiful journey baby<br>
+            You are my amazing and hard working man baby, you always work so hard at work and in everything 
+            you do and you always help your family too baby<br>
+            I want to always admire you while you do everything and tell you how proud I am of you, you are 
+            my favourite star my baby⭐❤️
+        </div>
+
+        <div class="signature">
+            With all my love,<br>
+            <strong>your silly little demetra</strong> (˶˃𐃷˂˶)
+        </div>
+
+        <button onclick="showSurprise()">hehehe my baby please click this button!!!</button>
+
+        <div id="surpriseMessage" class="secret-box">
+            HEHE MY BABY in this secret box I wanted to send you this beautiful verse to always remeber it please to help you baby "Blessed is the man who remains steadfast under trial, for when he has stood the test he will receive the crown of life, which God has promised to those who love him." James 1:12
+            Alles Gute zum Namenstag mein Herz❤️❤️
+            
+        </div>
+    </div>
+
+    <script>
+        function showSurprise() {
+            const secretDiv = document.getElementById('surpriseMessage');
+            secretDiv.style.display = 'block';
+            // Make it bounce a little
+            secretDiv.style.transform = 'scale(0.98)';
+            setTimeout(() => {
+                secretDiv.style.transform = 'scale(1)';
+            }, 150);
+        }
+    </script>
+
+</body>
+</html>
